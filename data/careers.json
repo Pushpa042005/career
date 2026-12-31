@@ -1,0 +1,37 @@
+{
+  "Data Analyst": {
+    "description": "analyze data, find trends, build charts and dashboards, business insights, statistics, reports",
+    "core": ["excel", "sql", "python", "statistics", "data visualization"],
+    "extra": ["power bi", "pandas", "communication"]
+  },
+  "Machine Learning Engineer": {
+    "description": "artificial intelligence, machine learning models, prediction, neural networks, automation, research, math",
+    "core": ["python", "statistics", "pandas", "machine learning", "sql"],
+    "extra": ["deep learning", "git", "docker"]
+  },
+  "Backend Developer": {
+    "description": "server side programming, apis, databases, system design, logic, building software services",
+    "core": ["java", "data structures and algorithms", "sql", "rest api", "git"],
+    "extra": ["spring boot", "system design", "docker"]
+  },
+  "Frontend Developer": {
+    "description": "websites, user interfaces, design, creativity, web apps, visual layout, user experience",
+    "core": ["html", "css", "javascript", "git", "react"],
+    "extra": ["typescript", "rest api", "ui design"]
+  },
+  "Cyber Security Analyst": {
+    "description": "security, ethical hacking, protecting networks, finding vulnerabilities, investigating attacks",
+    "core": ["networking", "linux", "cyber security", "python"],
+    "extra": ["sql", "cloud computing", "ethical hacking"]
+  },
+  "Cloud / DevOps Engineer": {
+    "description": "cloud platforms, deployment, automation, servers, infrastructure, reliability, pipelines",
+    "core": ["linux", "git", "cloud computing", "docker", "networking"],
+    "extra": ["python", "kubernetes", "ci/cd"]
+  },
+  "IoT Engineer": {
+    "description": "sensors, smart devices, hardware, embedded systems, smart farming, health monitoring, environment",
+    "core": ["c programming", "python", "iot", "networking", "embedded systems"],
+    "extra": ["cloud computing", "linux", "machine learning"]
+  }
+}
